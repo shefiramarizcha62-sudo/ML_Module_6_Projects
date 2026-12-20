@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# PDM local environment
+.pdm-python
+
+# Dataset
+data/image/citra.zip
+data/image/citra_extracted/
+data/image/citra_split/
+
+# Trained models
+models/image/*.keras
+
+# Temporary files
+.ipynb_checkpoints/
+.pytest_cache/
